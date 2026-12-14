@@ -17,8 +17,6 @@ Built with the **MERN** stack: MongoDB, Express, React, Node.js.
 | ![CI runs by outcome with pass rate](docs/screenshots/ci.png) | ![File hotspots treemap and files that change together](docs/screenshots/code.png) |
 | **Architecture** | **Wrapped** |
 | ![Auto-generated architecture diagram](docs/screenshots/architecture.png) | ![Year-in-code Wrapped story slide](docs/screenshots/wrapped.png) |
-| **Login** | |
-| ![GitHub sign-in page](docs/screenshots/login.png) | |
 
 ---
 
