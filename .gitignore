@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+*.log
+.DS_Store
+.meridian/
+
+# Report files and stray files kept out of the repo
+*.docx
+/{}
