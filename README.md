@@ -10,11 +10,15 @@ Built with the **MERN** stack: MongoDB, Express, React, Node.js.
 
 ## Screenshots
 
-> Add your own after running the app (see [Taking screenshots](#taking-screenshots)).
-
-| Dashboard | Repository selection | Login |
-| --- | --- | --- |
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Repositories](docs/screenshots/repos.png) | ![Login](docs/screenshots/login.png) |
+| Dashboard | Repository selection |
+| --- | --- |
+| ![Dashboard: KPI cards, commits over time and PR status](docs/screenshots/dashboard.png) | ![Repository list with sync status](docs/screenshots/repos.png) |
+| **CI & delivery** | **Code & branches** |
+| ![CI runs by outcome with pass rate](docs/screenshots/ci.png) | ![File hotspots treemap and files that change together](docs/screenshots/code.png) |
+| **Architecture** | **Wrapped** |
+| ![Auto-generated architecture diagram](docs/screenshots/architecture.png) | ![Year-in-code Wrapped story slide](docs/screenshots/wrapped.png) |
+| **Login** | |
+| ![GitHub sign-in page](docs/screenshots/login.png) | |
 
 ---
 
