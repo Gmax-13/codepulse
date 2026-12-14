@@ -10,3 +10,4 @@ coverage/
 # Report files and stray files kept out of the repo
 *.docx
 /{}
+*.mp4
